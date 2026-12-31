@@ -1,15 +1,20 @@
 # TAU CSC 307 Holiday Projects
 
-- **Full name:** Ayinla Modinat Bibitayo
-- **Matric number:** 25/10MSC136
-- **Flutter version:** 3.50.3
+## Student details
+
+- **Full name:** Ayinla, Modinat Bibitayo
+- **Matriculation number:** 25/10MSC136
+- **Level:** 300 Level
+- **GitHub username:** bibitayomodinat
+- **Flutter version:** 3.50.3 (stable)
+- **Dart version:** 3.14.3
 
 ## Apps
 
-1. [Student Profile Card](app1_profile_card/README.md)
-2. [Unit Converter](app2_unit_converter/README.md)
-3. [Expense Tracker](app3_expense_tracker/README.md)
-4. [Notes App](app4_notes_app/README.md)
+1. [Student Digital ID & Profile Card](app1_profile_card/README.md) — responsive profile card with light and dark themes.
+2. [Smart Unit & CGPA Calculator](app2_unit_converter/README.md) — unit conversion and CGPA tabs with input validation.
+3. [Personal Expense & Budget Tracker](app3_expense_tracker/README.md) — transaction navigation, category filters, and swipe-to-delete.
+4. [Offline Notes & Task Manager](app4_notes_app/README.md) — create, edit, delete, search, and on-device persistence.
 
 ## Screenshots
 
