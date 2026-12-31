@@ -27,7 +27,9 @@
 
 ### App 4: Notes App
 
-![Notes App](app4_notes_app/screenshots/notes-app.png)
+![Notes App with a completed note](app4_notes_app/screenshots/notes-app.png)
+
+![Notes App with a note in progress](app4_notes_app/screenshots/notes-in-progress.png)
 
 ## Run an app
 
